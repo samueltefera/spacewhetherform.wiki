@@ -23,8 +23,8 @@ Welcome to the space whether form wiki!
 ![image](https://user-images.githubusercontent.com/97363752/194026057-0fce4827-8f21-438a-aeed-f2921ca51e43.png)
 
 2. it  will update and send request at a certain time to the website  and it use pyqt web class
-3.
 ![image](https://user-images.githubusercontent.com/97363752/194028011-9b1cd033-e44e-420e-be0c-22a9d35ef0c3.png)
+![image](https://user-images.githubusercontent.com/97363752/194028387-0f286cd7-a883-4efe-a5bc-0dbdeedd20b8.png)
 
  
  
