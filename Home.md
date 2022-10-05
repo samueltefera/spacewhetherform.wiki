@@ -1,5 +1,5 @@
 Welcome to the space whether form wiki!
-# form and ionex plot
+# Form and Ionex plot
 
 1. create design for the form in Qt designer.
 ![image](https://user-images.githubusercontent.com/97363752/194017018-f033285e-2d67-4710-a266-1dcf8a81590d.png)
@@ -10,7 +10,7 @@ Welcome to the space whether form wiki!
 6. after TEC ionex data extracted put it into arrays and plot the data. as the the time changes in hourly manner the plot also changes in the form.
 ![image](https://user-images.githubusercontent.com/97363752/194020140-23201dca-757b-4f9c-a273-bd18a42d5b3b.png)
 
-# web scraping and dst plot
+# Web Scraping and dst plot
 1. Beutyfulsoup is used to scrape https://wdc.kugi.kyoto-u.ac.jp/dst_realtime/presentmonth/.
 2. and save the data to kyotob.csv file.
 ![image](https://user-images.githubusercontent.com/97363752/194021072-5ddacf5c-5c19-4e30-9be4-72686d73bcec.png)
@@ -18,7 +18,7 @@ Welcome to the space whether form wiki!
 4. after it is changed into the data frame we use  matplotlib to plot the data frame
 5. after that display the real time  data hourly from kyoto dst
 
-# image links and YouTube video link
+# Image Links and YouTube video link
 1.inserting the links to pyqt labels 
 ![image](https://user-images.githubusercontent.com/97363752/194026057-0fce4827-8f21-438a-aeed-f2921ca51e43.png)
 
